@@ -1,0 +1,68 @@
+*
+{
+    margin:0;
+    padding: 0;
+}
+.container
+{
+    height: 60dvh;
+    background-color: rgb(243, 226, 237);
+}
+h1{
+    text-align: center;
+    font-size: 3rem;
+     font-family: 'Amiri', serif;
+     letter-spacing: 0.8px;
+     line-height: 1.8;
+     word-spacing: 3px;
+     /* padding-top: 10%; */
+     
+
+}
+h5{
+    text-align: center;
+    margin-top: 5%;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 1.4rem;
+    letter-spacing: 1.2px;
+}
+h6{
+    text-align: center;
+    margin-top: 5%;
+    font-size: 16px;
+    line-height: 1.9px;
+    color: #7d5137;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+.photo
+{
+    background-image: url('../../assets/photos/iconthird.png');
+    background-position: center;
+     height: 80px;
+     background-position: center;
+     background-size: contain;
+     width: 50%;
+     margin-left: 25%;
+     color: #f1e3db;
+     padding-top: 50px;
+}
+.photos
+{
+    background-image: url('../../assets/photos/iconfour.png');
+    background-position: center;
+     height: 80px;
+     background-position: center;
+     background-size: contain;
+     width: 50%;
+     margin-left: 25%;
+     margin-top: 10%;
+    
+     color: #f1e3db;
+}
+/* @media (max-width:850px) {
+    .container
+
+{
+    width: 100dvh;
+}} */

@@ -1,0 +1,99 @@
+*
+{
+    padding: 0;
+    margin: 0;
+}
+.container
+{
+    height: 100dvh;
+    background:linear-gradient(180deg,
+    #d0b1c6 0%,
+    #f3ece6 40%,
+    #ecccc1 100%) ;
+}
+h4{
+   padding-top:40px;
+   text-align: center;
+   font-family: sans-serif;
+letter-spacing: 1.2px;
+color: #83463c;
+}
+h1{
+    padding-top:20px;
+    font-size: 2rem;
+   text-align: center;
+letter-spacing: 1.2px;
+
+}
+.photo
+{
+    background-image: url('../../assets/photos/icontwo.png');
+    background-position: center;
+     height: 80px;
+     background-position: center;
+     background-size: contain;
+     width: 50%;
+     margin-left: 25%;
+     color: #d8c8bf;
+}
+.details{
+    width: 300px;
+    height: 140px;
+    background-color: #d8c8bf;
+    margin-bottom: 5%;
+    border-radius: 2% 13%;
+    border: 1px solid rgb(90, 46, 53);
+    box-shadow: 2px 4px 10px rgb(70, 60, 5);
+    margin-left: 20%;
+    background-color: rgb(222, 208, 208);
+    transform:translateX(-100%) ;
+    opacity: 0;
+}
+.icon
+{
+    width: 12%;
+
+    background-color: #efe6e2;
+    text-align: center;
+    color: #83463c;
+    margin-left: 44%;
+    margin-top: 4%;
+    border-radius: 45%;
+}
+h5{
+    font-family: sans-serif;
+    letter-spacing: 1.2px;
+    text-align: center;
+    margin-top: 4%;
+    font-size: 14x
+}
+
+h3
+{
+    letter-spacing: 1.2px;
+    text-align: center;
+    margin-top: 4%;
+    font-size: 20px;
+    color: #4d1f18;
+    font-style: italic;
+}
+.details.show
+{
+    transform: translateX(0);
+    opacity: 1;
+    transition: all 0.5s ease-in;
+}
+.hi
+{
+      transform:translateX(100%) ;
+    opacity: 0;
+}
+.hi.show
+{
+    transform: translateX(0);
+    opacity: 1;
+    transition: all 0.5s ease-in;
+}
+.details:hover{
+    background-color: #f5f5f5;
+}
